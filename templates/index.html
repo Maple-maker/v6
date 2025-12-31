@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BOM ➜ DD1750 (Flask v4 patched)</title>
+</head>
+<body>
+  <h2>BOM ➜ DD1750 (Flask v4 patched)</h2>
+  <form action="/generate" method="post" enctype="multipart/form-data">
+    <label for="bom">BOM (PDF):</label><br>
+    <input type="file" name="bom"><br><br>
+    <label for="template">DD1750 template (flat PDF):</label><br>
+    <input type="file" name="template"><br><br>
+    <label>Start parsing at page (0-based):</label>
+    <input type="number" name="start_page" value="0"><br><br>
+    <input type="submit" value="Generate DD1750">
+  </form>
+</body>
+</html>
